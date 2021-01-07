@@ -21,9 +21,9 @@
 ---
 ### Selectors Xpath or CSS?
 
-` The use of XPath is generally discouraged for several reasons: it turns out to be a complicated method to use; also there’s no need to use them by development teams, so developers won’t be aware of actions that change XPath location of elements, but these actions will difficult a lot the tests that are using this method; furthermore XPath is implemented differently amongst browsers, so you’ll have to be aware of those differences when using it. However, the use of XPath can be recommended in specific cases, for instance when needing to locate a parent element of the one we can track down, XPath can offer this feature easier than other methods available.
+`The use of XPath is generally discouraged for several reasons: it turns out to be a complicated method to use; also there’s no need to use them by development teams, so developers won’t be aware of actions that change XPath location of elements, but these actions will difficult a lot the tests that are using this method; furthermore XPath is implemented differently amongst browsers, so you’ll have to be aware of those differences when using it. However, the use of XPath can be recommended in specific cases, for instance when needing to locate a parent element of the one we can track down, XPath can offer this feature easier than other methods available.`
 
-Simon defends that CSS locators are preferable for many reasons, for instance they are shared with Design and UX teams, so there are more people aware of them and they won’t change that easily. This makes tests based in CSS locators more maintainable than the ones based in unknown locators beyond test teams like XPath. Another plus of using CSS locators is that they are less brittle, being able to survive general DOM re-buildings. `
+`Simon defends that CSS locators are preferable for many reasons, for instance they are shared with Design and UX teams, so there are more people aware of them and they won’t change that easily. This makes tests based in CSS locators more maintainable than the ones based in unknown locators beyond test teams like XPath. Another plus of using CSS locators is that they are less brittle, being able to survive general DOM re-buildings.`
 
 > https://conference.eurostarsoftwaretesting.com/liveblogged-automated-web-testing-traps-unwary-simon-stewart
 
