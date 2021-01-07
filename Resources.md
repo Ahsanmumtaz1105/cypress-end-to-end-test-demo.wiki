@@ -22,6 +22,9 @@
 > Working Example: https://github.com/cypress-io/cypress-example-recipes/tree/master/examples/blogs__iframes <br/>
 > community package: https://www.npmjs.com/package/cypress-iframe <br/>
 
+### CSS Selector - Chrome Extension
+> https://chrome.google.com/webstore/detail/css-selector-helper-for-c/gddgceinofapfodcekopkjjelkbjodin?hl=en
+
 
 ---
 ### Selectors Xpath or CSS?
